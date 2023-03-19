@@ -7,6 +7,7 @@ The codes will be available both for Matlab and Python.
 
 ## Examples:
 
+![](https://github.com/alxgom/-stitched_colorbars/blob/main/Matlab%20codes/jet_example.png)
 
-
+![](https://github.com/alxgom/-stitched_colorbars/blob/main/Matlab%20codes/topoexample.png)
 
